@@ -3,7 +3,7 @@
 SmartEdu is a full-stack, responsive PHP 8.2+ learning management & exam preparation platform supporting students from **Class 8th to Class 12th (Science, Commerce, Arts)**, **Diploma & Polytechnic (Sem 1–6)**, **Engineering (B.Tech CSE/IT/ME/Civil/EE/ECE/AI&ML/DS with C/C++/Java/Python/SQL coding labs)**, **Railway Recruitment (RRB NTPC, Group D, ALP, Technician, JE, RPF)**, and **Competitive Exams (SSC, Banking, UPSC, State PCS, CTET, CUET, JEE Main, NEET, Defence)**.
 
 ---
-
+ 
 ## Features Implemented
 
 - **Premium White & Blue UI/UX** with dark/light theme toggle, responsive sidebar + mobile bottom navigation, skeleton loaders, smooth transitions, and `Plus Jakarta Sans` + `Inter` typography.
