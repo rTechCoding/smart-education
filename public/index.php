@@ -30,7 +30,7 @@ if ($uri === '/admin' || $uri === '/admin/' || str_starts_with($uri, '/admin/'))
     require __DIR__ . '/admin/index.php';
     exit;
 }
-
+ 
 $csrf = Security::csrfToken();
 ?><!DOCTYPE html>
 <html lang="en" dir="ltr" data-theme="light">
