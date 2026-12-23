@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /**
- * Built-in PHP server router: php -S 127.0.0.1:8090 -t public public/router.php 
+ * Built-in PHP server router: php -S 127.0.0.1:8090 -t public public/router.php
  */
 $uri = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 $publicFile = __DIR__ . $uri;
