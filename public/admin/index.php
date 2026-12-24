@@ -29,7 +29,7 @@ $csrf = Security::csrfToken();
     .admin-sidebar .nav-item:hover { background: rgba(255,255,255,0.1); color: #fff; }
     .admin-sidebar .nav-item.active { background: linear-gradient(135deg, #1d63ed, #3b82f6); color: #fff; font-weight: 600; box-shadow: 0 4px 12px rgba(29,99,237,0.35); }
     .admin-login-wrap { min-height: 100vh; display: grid; place-items: center; padding: 1.5rem; background: radial-gradient(circle at top right, #dbeafe, #f3f7ff 55%, #e0e7ff); }
-
+  
     .adm-topbar { gap: 0.75rem; }
     .adm-topbar-left { display: flex; align-items: center; gap: 0.65rem; min-width: 0; flex: 1; }
     .adm-topbar-right { display: flex; align-items: center; gap: 0.5rem; flex-shrink: 0; }
