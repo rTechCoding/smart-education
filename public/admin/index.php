@@ -22,7 +22,7 @@ $csrf = Security::csrfToken();
   <style>
     .admin-shell-bar { background: linear-gradient(135deg, #0b1f4d, #1d4ed8); color: #fff; }
     .admin-shell-bar .brand-title, .admin-shell-bar .brand-sub { color: #fff; }
-    .admin-shell-bar .brand-title span { color: #ffd02f; }
+    .admin-shell-bar .brand-title span { color: #ffd02f; } 
     .admin-sidebar { background: #0b1f4d; border-inline-end: 1px solid rgba(255,255,255,0.08); }
     .admin-sidebar .nav-group-label { color: rgba(255,255,255,0.46); font-size: 0.64rem; letter-spacing: 0.09em; }
     .admin-sidebar .nav-item { color: rgba(255,255,255,0.82); cursor: pointer; border: 0; background: transparent; width: 100%; text-align: start; font-size: 0.85rem; }
