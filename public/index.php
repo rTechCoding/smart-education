@@ -7,7 +7,7 @@ use SmartEdu\Controllers\ApiRouter;
 use SmartEdu\Controllers\PdfNotesController;
 use SmartEdu\Core\Database;
 use SmartEdu\Core\Security;
- 
+
 // Ensure DB Bootstrapped Cleanly
 Database::pdo();
 Security::startSession();
@@ -20,7 +20,7 @@ if (str_starts_with($uri, '/api/') || $uri === '/api') {
     ApiRouter::dispatch($method, $uri);
 }
 
-// Print-ready A4 PDF study notes & solved booklets
+// Print-ready A4 PDF Study Notes & solved booklets
 if (str_starts_with($uri, '/notes/pdf/')) {
     PdfNotesController::handle($uri);
 }
