@@ -15,12 +15,12 @@ Security::startSession();
 $uri = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
 
-// Dispatch API routes 
+// Dispatch API routes
 if (str_starts_with($uri, '/api/') || $uri === '/api') {
     ApiRouter::dispatch($method, $uri);
 }
 
-// Print-ready A4 PDF Study Notes & solved booklets
+// Print-ready A4 PDF Study Notes & solved Booklets
 if (str_starts_with($uri, '/notes/pdf/')) {
     PdfNotesController::handle($uri);
 }
