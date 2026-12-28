@@ -19,7 +19,7 @@ if (str_starts_with($uri, '/api/') || $uri === '/api') {
     ApiRouter::dispatch($method, $uri);
 }
 
-// Print-ready A4 PDF Study Notes & solved Booklets
+// Print-ready A4 PDF Study Notes & Solved Booklets
 if (str_starts_with($uri, '/notes/pdf/')) {
     PdfNotesController::handle($uri);
 }
