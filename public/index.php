@@ -2,7 +2,6 @@
 declare(strict_types=1);
 
 require_once dirname(__DIR__) . '/config/config.php';
-
 use SmartEdu\Controllers\ApiRouter;
 use SmartEdu\Controllers\PdfNotesController;
 use SmartEdu\Core\Database;
