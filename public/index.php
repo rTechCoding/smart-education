@@ -7,7 +7,7 @@ use SmartEdu\Controllers\PdfNotesController;
 use SmartEdu\Core\Database;
 use SmartEdu\Core\Security;
  
-// Ensure DB bootstrapped cleanly 
+// Ensure DB bootstrapped Cleanly 
 Database::pdo();
 Security::startSession();
   
