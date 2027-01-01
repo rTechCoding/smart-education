@@ -24,7 +24,7 @@ if (str_starts_with($uri, '/notes/pdf/')) {
     PdfNotesController::handle($uri);
 }
 
-// Route /admin to separate admin portal
+// Route / admin to separate admin portal
 if ($uri === '/admin' || $uri === '/admin/' || str_starts_with($uri, '/admin/')) {
     require __DIR__ . '/admin/index.php';
     exit;
